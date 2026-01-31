@@ -1,4 +1,53 @@
 /* Add screen styles below */
-a.active {
-    font-weight: bold;
+body {
+    background: #A9BCD0;
+    margin-top: 100px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card {
+    width: 500px;
+    margin: 0 auto;
+    background: #D8DBE2;
+    color: #373F51;
+    height: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+
+
+.card div {
+    padding: 20px;
+}
+
+#company {
+
+}
+
+h1 {
+    background: #58A4B0;
+    padding: 20px;
+    margin: 0;
+    border-radius: 20px 20px 0 0;
+}
+
+img {
+    float: left;
+    margin-right: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(218, 164, 154,.8);
+}
+
+h2 {
+    margin: 0;
+    font-style: italic;
+}
+
+ul {
+    list-style-type: none ;
+    font-weight: 100;
+}
+
+p {
+    font-weight: 700;
 }
